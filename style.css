@@ -1,0 +1,71 @@
+body {
+    background: 
+      linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)),
+      url("https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1") 
+      no-repeat center center fixed;
+
+    background-size: cover;
+    color: #d4af37;
+    font-family: Arial, sans-serif;
+}
+
+.quiz-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(0,0,0,0.85);
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(212,175,55,0.3);
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.timer {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.score {
+    float: right;
+}
+
+.flag {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.btn-gold {
+    background: #d4af37;
+    color: black;
+    border: none;
+    margin: 5px;
+    width: 100%;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.flag-img {
+    width: 80px;
+    height: auto;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.btn-gold:hover {
+    background: black;
+    color: #d4af37;
+    border: 1px solid #d4af37;
+}
+
+.video-link {
+    color: #d4af37;
+    text-decoration: underline;
+}
